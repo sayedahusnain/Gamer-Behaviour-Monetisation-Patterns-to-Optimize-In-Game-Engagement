@@ -51,3 +51,5 @@ Key Findings & Insights
  Dashboard Preview
 
 <img width="1296" height="727" alt="image" src="https://github.com/user-attachments/assets/b310919c-12b4-4853-b3dd-8ebbf1eeabad" />
+<img width="1234" height="684" alt="image" src="https://github.com/user-attachments/assets/e7012070-6f8a-4776-801a-56cd49627e1c" />
+
